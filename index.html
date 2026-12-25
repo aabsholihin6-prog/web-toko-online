@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yupilovee - Toko Novel Harga Terjangkau</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Header dan Identitas Toko -->
+  <header>
+    <div class="brand-box">
+      <img src="logo.jpeg" alt="Logo Yupilovee" class="logo-img">
+      <h1>Yupilovee</h1>
+    </div>
+
+    <!-- Navigasi Utama -->
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">tentang kami</a>
+      <a href="#produk">produk</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <!-- Konten Utama -->
+  <main>
+    <!-- Banner Promosi (2 Kolom) -->
+    <section id="beranda" class="banner">
+      <div class="hero-grid">
+        <div class="hero-teks">
+          <span class="badge-hero">Preloved Novel</span>
+          <h2>Koleksi Novel Pilihan Harga Di Bawah Pasaran</h2>
+          <p>Temukan novel favoritmu di Yupilovee dengan harga lebih hemat untuk menemani waktu bacamu.</p>
+
+          <div class="hero-stats">
+            <div class="stat-box">
+              <strong>9</strong>
+              <span>Judul Novel</span>
+            </div>
+            <div class="stat-box">
+              <strong>3</strong>
+              <span>Kategori</span>
+            </div>
+            <div class="stat-box">
+              <strong>Hemat</strong>
+              <span>Di Bawah Pasar</span>
+            </div>
+          </div>
+
+          
+
+          <div class="hero-aksi">
+            <a href="#produk" class="btn-lihat-koleksi">Lihat Koleksi Novel</a>
+            <a href="#kontak" class="btn-sekunder">Kontak Toko</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img src="banner.png" alt="Banner Promosi Toko Novel yupilovee">
+        </div>
+      </div>
+    </section>
+
+     <!-- Tentang Kami (2 Kolom) -->
+    <section id="tentang" class="tentang-section">
+      <div class="section-head-center">
+        <span class="label-kecil">Tentang Toko</span>
+        <h2>Cerita di Balik yupilovee</h2>
+      </div>
+
+      <div class="tentang-grid">
+        <div class="tentang-media">
+          <img src="logo.jpeg" alt="Logo yupilovee" class="tentang-logo">
+        </div>
+        <div class="tentang-card">
+          <h3>Salam kenal dari Yupilovee</h3>
+          <p>
+            <strong>Yupilovee</strong> adalah toko buku online yang menghadirkan berbagai judul novel pilihan
+            dengan harga di bawah pasaran. Kami membantu pembaca mendapatkan buku berkualitas dengan harga
+            yang lebih ramah di kantong.
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Kategori Produk -->
+    <section id="kategori" class="kategori-section">
+      <h2>Kategori Novel</h2>
+      <ul class="daftar-kategori">
+        <li data-kategori="Fiksi & Drama">Fiksi &amp; Drama</li>
+        <li data-kategori="Sastra & Sejarah">Sastra &amp; Sejarah</li>
+        <li data-kategori="Cerita Populer">Cerita Populer</li>
+      </ul>
+    </section>
+
+    <!-- Pencarian, Filter, dan Daftar Produk -->
+    <section id="produk" class="produk-section">
+      <h2>Daftar Novel</h2>
+
+      <div class="fitur-produk">
+        <input type="text" id="input-cari" placeholder="Cari judul novel...">
+        <select id="filter-kategori">
+          <option value="semua">Semua Kategori</option>
+          <option value="Fiksi & Drama">Fiksi &amp; Drama</option>
+          <option value="Sastra & Sejarah">Sastra &amp; Sejarah</option>
+          <option value="Cerita Populer">Cerita Populer</option>
+        </select>
+      </div>
+
+      <div class="daftar-produk" id="daftar-produk">
+        <!-- 8 produk novel akan ditampilkan secara dinamis oleh script.js -->
+      </div>
+    </section>
+
+    <!-- Keranjang Belanja -->
+    <section id="keranjang" class="keranjang">
+      <h2>Keranjang Belanja</h2>
+      <div id="daftar-keranjang">Belum ada produk.</div>
+      <h3>Total Belanja: <span id="total-belanja">Rp0</span></h3>
+    </section>
+
+    <!-- Formulir Checkout -->
+    <section id="checkout" class="checkout">
+      <h2>Checkout / Pemesanan</h2>
+      <form id="form-checkout">
+        <label for="nama-pembeli">Nama Lengkap</label>
+        <input type="text" id="nama-pembeli" placeholder="Masukkan nama lengkap">
+
+        <label for="telepon">Nomor Telepon</label>
+        <input type="tel" id="telepon" placeholder="Contoh: 081234567890">
+
+        <label for="alamat">Alamat Pengiriman</label>
+        <textarea id="alamat" placeholder="Masukkan alamat lengkap"></textarea>
+
+        <label for="pembayaran">Metode Pembayaran</label>
+        <select id="pembayaran">
+          <option value="">Pilih metode pembayaran</option>
+          <option value="Transfer Bank">Transfer Bank</option>
+          <option value="COD">Bayar di Tempat (COD)</option>
+          <option value="E-Wallet">E-Wallet</option>
+        </select>
+
+        <label for="catatan">Catatan Tambahan</label>
+        <textarea id="catatan" placeholder="Catatan untuk penjual (opsional)"></textarea>
+
+        <button type="submit">Buat Pesanan</button>
+      </form>
+    </section>
+
+    <!-- Ringkasan Pesanan -->
+    <section class="ringkasan-pesanan" id="ringkasan-pesanan" style="display: none;">
+      <h2>Ringkasan Pesanan</h2>
+      <div id="isi-ringkasan"></div>
+    </section>
+
+    <!-- Informasi Kontak -->
+    <section id="kontak">
+      <h2>Informasi Kontak</h2>
+      <p>Kunjungi akun resmi toko novel yupiilovee untuk pemesanan dan update koleksi terbaru:</p>
+
+      <div class="kontak-grid">
+        <a href="https://id.shp.ee/fxdCMMF6" target="_blank" rel="noopener noreferrer" class="kontak-card shopee">
+          <div class="kontak-ikon">🛍️</div>
+          <div class="kontak-info">
+            <h3>Shopee</h3>
+            <p>@yupiilovee</p>
+          </div>
+        </a>
+
+        <a href="https://www.tiktok.com/@yup1lovee?_r=1&_t=ZS-9C9tg5eQIiI" target="_blank" rel="noopener noreferrer" class="kontak-card tiktok">
+          <div class="kontak-ikon">🎵</div>
+          <div class="kontak-info">
+            <h3>TikTok</h3>
+            <p>@yupiilovee</p>
+          </div>
+        </a>
+
+        <a href="https://www.instagram.com/yup1lovee?lqvp=M3FxN3hncXRqYzhi" target="_blank" rel="noopener noreferrer" class="kontak-card instagram">
+          <div class="kontak-ikon">📸</div>
+          <div class="kontak-info">
+            <h3>Instagram</h3>
+            <p>@Yupiilovee</p>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 yupilovee. Terimakasih sudah berkunjung.</p>
+  </footer>
+</body>
+</html>
